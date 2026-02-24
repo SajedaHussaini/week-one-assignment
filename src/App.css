@@ -1,0 +1,109 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(120deg, #f6f9ff, #e9ecff);
+  justify-content: center;
+  display: flex;
+  align-items: flex-start;
+}
+
+.app {
+  max-width: 650px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 35px;
+  color: #2d2d2d;
+}
+
+.Badge {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px 22px;
+  margin-bottom: 16px;
+
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+
+  cursor: pointer;
+  animation: slideIn 0.6s ease forwards;
+  transition: all 0.3s ease;
+}
+
+.Badge:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.rowlabel {
+  font-size: 17px;
+  opacity: 0.85;
+  letter-spacing: 0.5px;
+  color:#eee9e9;
+}
+
+.rowvalue {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive*/
+/* ===== Responsive ===== */
+
+@media (max-width: 768px) {
+  .app {
+    margin: 40px 20px;
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 22px;
+    margin-bottom: 25px;
+  }
+
+  .Badge {
+    padding: 14px 16px;
+  }
+
+  .rowlabel,
+  .rowvalue {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Badge {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .rowlabel,
+  .rowvalue {
+    font-size: 14px;
+  }
+}
